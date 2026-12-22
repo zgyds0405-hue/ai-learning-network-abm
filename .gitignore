@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+simulation/*_results/*.png
+simulation/*_results/*.pdf
+simulation/*_results/*.svg
+simulation/check/*.npz
+simulation/check/*.pdf
+simulation/check/*.png
+simulation/check/*summary.csv
